@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d9f65b0b-7a26-428a-aa0d-14a1d825e736" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StartGame.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Color.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Color.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/GameEngine$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/GameEngine.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/GameEngine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/GameStatus.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/GameStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Input.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Input.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Mission.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Mission.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Player.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Player.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Renderer.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Renderer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Spaceship.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Spaceship.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/AbstractMiniGame.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/AbstractMiniGame.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/DECIPHER.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/DECIPHER.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/FIGHT$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/FIGHT.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/FIGHT.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGame.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGame.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGameFactory$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGameFactory.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGameFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGameType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MiniGameType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/Monster.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/Monster.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MonsterType.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/MonsterType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/SOLVE.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/SOLVE.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/AttackStrategy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/AttackStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/BerserkAttackStrategy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/BerserkAttackStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/NormalAttackStrategy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/minigames/strategy/NormalAttackStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/PlayerTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/minigames/MiniGameFactoryTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/minigames/SolveMiniGameInteractionTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/minigames/strategy/BerserkAttackStrategyTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/minigames/strategy/NormalAttackStrategyTest.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="35CppZxRdl7B1QQvBrKwuDx9F9s" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.BerserkAttackStrategyTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MiniGameFactoryTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NormalAttackStrategyTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PlayerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SolveMiniGameInteractionTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Vytautas/OneDrive/Desktop/Space Courier V3&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/User/IdeaProjects/Space Courier V3/src/main/java/org/example/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.AIAssistantPromptsLibrary&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="JUnit.BerserkAttackStrategyTest">
+    <configuration name="BerserkAttackStrategyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SpaceCourierV3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.minigames.strategy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.minigames.strategy" />
+      <option name="MAIN_CLASS_NAME" value="org.example.minigames.strategy.BerserkAttackStrategyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MiniGameFactoryTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SpaceCourierV3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.minigames.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.minigames" />
+      <option name="MAIN_CLASS_NAME" value="org.example.minigames.MiniGameFactoryTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NormalAttackStrategyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SpaceCourierV3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.minigames.strategy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.minigames.strategy" />
+      <option name="MAIN_CLASS_NAME" value="org.example.minigames.strategy.NormalAttackStrategyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PlayerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SpaceCourierV3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.PlayerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SolveMiniGameInteractionTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SpaceCourierV3" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.minigames.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.minigames" />
+      <option name="MAIN_CLASS_NAME" value="org.example.minigames.SolveMiniGameInteractionTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.BerserkAttackStrategyTest" />
+        <item itemvalue="JUnit.SolveMiniGameInteractionTest" />
+        <item itemvalue="JUnit.PlayerTest" />
+        <item itemvalue="JUnit.NormalAttackStrategyTest" />
+        <item itemvalue="JUnit.MiniGameFactoryTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d9f65b0b-7a26-428a-aa0d-14a1d825e736" name="Changes" comment="" />
+      <created>1762624093750</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762624093750</updated>
+      <workItem from="1762624094680" duration="17419000" />
+      <workItem from="1764943033991" duration="6393000" />
+      <workItem from="1765177702601" duration="1047000" />
+      <workItem from="1765196391610" duration="9492000" />
+      <workItem from="1765216520888" duration="464000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
